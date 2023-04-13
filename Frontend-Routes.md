@@ -1,7 +1,10 @@
 - /
   - Header
-  - Search
+  - SearchBar
   - Explore
+    - RestaurantRow
+    - RestaurantRow
+    ...
 - /login
   - Header
   - SessionForm
@@ -33,6 +36,17 @@
   - Header
   - ReservationInfo
   - AdditionalInfoForm
+- /search
+  - Header
+  - SearchBar
+  - FilterSidebar
+    - FilterElement
+    - FilterElement
+    ...
+  - RestaurantResults
+    - Result
+    - Result
+    ...
 - /user/profile/edit
   - Header
   - UserSidebar

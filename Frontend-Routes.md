@@ -4,7 +4,7 @@
   - Explore
     - RestaurantRow
     - RestaurantRow
-    ...
+    - ...
 - /login
   - Header
   - SessionForm
@@ -42,7 +42,7 @@
   - FilterSidebar
     - FilterElement
     - FilterElement
-    ...
+    - ...
   - RestaurantResults
     - Result
     - Result

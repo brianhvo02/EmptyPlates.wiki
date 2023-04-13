@@ -46,7 +46,7 @@
   - RestaurantResults
     - Result
     - Result
-    ...
+    - ...
 - /user/profile/edit
   - Header
   - UserSidebar

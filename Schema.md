@@ -6,6 +6,7 @@
 | ----------- | :-------: | ------- |
 | `id` | bigint | not null, primary key |
 | `email` | string | not null, indexed, unique |
+| `phone_number` | string | not null, indexed, unique |
 | `display_name` | string |
 | `first_name` | string | not null |
 | `last_name` | string | not null |
@@ -18,6 +19,7 @@
 
 - `neighborhood_id` references `neighborhoods`
 - index on `email, unique: true`
+- index on `phone_number, unique: true`
 - index on `session_token, unique: true`
 - index on `neighborhood_id`
 - `has_one primary_neighborhood`
@@ -33,6 +35,8 @@
 | `id` | bigint | not null, primary key |
 | `name` | string | not null, indexed, unique |
 | `bio` | string | not null |
+| `address` | string | not null |
+| `phone_number` | string | not null |
 | `price_range` | integer | not null, indexed |
 | `neighborhood_id` | string | not null, indexed, foreign key |
 | `cuisine_id` | string | not null, foreign key |

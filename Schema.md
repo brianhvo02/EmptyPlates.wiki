@@ -98,6 +98,18 @@
 - `has_one restaurant, through: reservations`
 - `has_one reservation`
 
+## `available_times`
+
+| Column Name | Data Type | Details |
+| ----------- | :-------: | ------- |
+| `id` | bigint | not null, primary key |
+| `date` | date | not null, indexed |
+| `time` | time | not null, indexed |
+| `limit` | integer | not null |
+| `restaurant_id` | integer | not null, indexed, foreign_key |
+
+- index on `[date, time, restaurant_id], unique: true`
+
 ## `neighborhoods`
 
 | Column Name | Data Type | Details |

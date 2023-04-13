@@ -1,0 +1,56 @@
+- /
+  - Header
+  - Search
+  - Explore
+- /login
+  - Header
+  - SessionForm
+- /signup
+  - Header
+  - SessionForm
+- /restaurant/:restaurant
+  - Header
+  - Restaurant
+    - RestaurantInfo
+      - InfoNavbar
+      - InfoOverview
+      - InfoReviews
+        - ReviewFilter
+        - Review
+          - ReviewProfile
+          - ReviewContent
+    - RestaurantReserve
+    - RestaurantMap
+- /restaurant/:restaurant/edit
+  - Header
+  - Restaurant
+    - RestaurantInfo
+      - InfoNavbar
+      - InfoOverview
+    - RestaurantReserve
+    - RestaurantMap
+- /restaurant/:restaurant/reserve
+  - Header
+  - ReservationInfo
+  - AdditionalInfoForm
+- /user/profile/edit
+  - Header
+  - UserSidebar
+  - UserProfile
+- /user/reservations
+  - Header
+  - UserSidebar
+  - UserReservations
+    - CurrentReservations
+    - PastReservations
+- /user/reservation/:reservation_id
+  - Header
+  - ReservationInfo
+  - UserInfo
+  - PastReservations
+- /user/reservation/:reservation_id/edit
+  - Header
+  - ReservationInfo
+- /user/reservation/:reservation_id/review
+  - Header
+  - ReviewEditor

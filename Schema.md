@@ -33,7 +33,8 @@
 | Column Name | Data Type | Details |
 | ----------- | :-------: | ------- |
 | `id` | bigint | not null, primary key |
-| `name` | string | not null, indexed, unique |
+| `url_id` | string | not null, indexed, unique |
+| `name` | string | not null, indexed |
 | `bio` | string | not null |
 | `address` | string | not null |
 | `phone_number` | string | not null |
@@ -47,7 +48,8 @@
 - `neighborhood_id` references `neighborhoods`
 - `cuisine_id` references `cuisines`
 - `owner_id` references `users`
-- index on `name, unique: true`
+- index on `url_id, unique: true`
+- index on `name`
 - index on `neighborhood`
 - index on `cuisine`
 - index on `price_range`

@@ -88,7 +88,7 @@
 | `service` | integer | not null |
 | `ambience` | integer | not null |
 | `review` | text |
-| `reservation_id` |  | not null, indexed, foreign key |
+| `reservation_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
